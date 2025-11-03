@@ -2,13 +2,15 @@ package dasturlash.uz.repository;
 
 
 import dasturlash.uz.dto.Contact;
+import org.springframework.stereotype.Repository;
 
 import java.util.LinkedList;
 import java.util.List;
 import java.util.stream.Collectors;
 
+@Repository
 public class ContactRepository {
-    private List<Contact> contactList;
+    private List<Contact> contactList = new LinkedList<>();
 
     public boolean saveContact(Contact contact) {
         contactList.add(contact);

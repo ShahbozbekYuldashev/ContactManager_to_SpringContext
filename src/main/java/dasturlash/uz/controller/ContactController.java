@@ -3,12 +3,20 @@ package dasturlash.uz.controller;
 
 import dasturlash.uz.dto.Contact;
 import dasturlash.uz.service.ContactService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Controller;
+import org.springframework.stereotype.Service;
 
 import java.util.Scanner;
 
+@Component
 public class ContactController {
+    @Autowired
     private ContactService contactService;
+    @Autowired
     private Scanner strScanner;
+    @Autowired
     private Scanner numScanner;
 
     public void start() {
